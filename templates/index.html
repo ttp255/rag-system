@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Chatbot UI</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../static/css/style.css">
+</head>
+<body class="bg-gray-100 flex items-center justify-center h-screen">
+  <div class="w-full max-w-lg bg-white rounded-lg shadow-lg flex flex-col h-[80vh]">
+    <!-- Header -->
+    <div class="bg-blue-600 text-white p-4 rounded-t-lg">
+      <h1 class="text-xl font-bold">Chatbot</h1>
+    </div>
+
+    <!-- Khu vực chat -->
+    <div id="chatArea" class="flex-1 p-4 overflow-y-auto">
+      <!-- Container cho hiệu ứng waiting -->
+      <div id="waitingIndicator" class="hidden flex justify-start mb-4">
+        <div class="flex items-center space-x-2 bg-gray-200 p-3 rounded-lg">
+          <div class="w-2 h-2 bg-gray-600 rounded-full animate-bounce"></div>
+          <div class="w-2 h-2 bg-gray-600 rounded-full animate-bounce" style="animation-delay: -0.16s;"></div>
+          <div class="w-2 h-2 bg-gray-600 rounded-full animate-bounce" style="animation-delay: -0.32s;"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Khu vực input -->
+    <div class="p-4 border-t flex items-center gap-2">
+      <label class="cursor-pointer">
+        <input type="file" id="fileInput" class="hidden" />
+        <svg
+          class="w-6 h-6 text-gray-600"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M15.172 7l-6.586 6.586a2 2 0 002.828 2.828L17 10.828V17h2V7h-10z"
+          />
+        </svg>
+      </label>
+      <input
+        type="text"
+        id="messageInput"
+        class="flex-1 p-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+        placeholder="Nhập tin nhắn..."
+      />
+      <button
+        id="sendButton"
+        class="bg-blue-600 text-white p-2 rounded-lg hover:bg-blue-700"
+      >
+        Gửi
+      </button>
+    </div>
+  </div>
+
+  <script src="../static/js/script.js"></script>
+</body>
+</html>

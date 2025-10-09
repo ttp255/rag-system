@@ -1,0 +1,23 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[codz]
+*$py.class
+
+# folder 
+file/
+chroma/
+
+# enviroment
+.venv/
+.env
+
+# requirements innitail
+requirements.txt
+
+# test function
+test.ipynb
+
+
+# html for scalablity afterward
+chat.html
+quizz.html
