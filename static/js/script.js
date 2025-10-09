@@ -30,6 +30,13 @@ function hideWaiting() {
   waitingIndicator.classList.add('hidden');
 }
 
+// Tin nhắn giới thiệu từ chatbot khi khởi tạo
+document.addEventListener('DOMContentLoaded', () => {
+  const introMessage = `Hello! I am Chatbot, created to support you. 
+  You can send me a message to chat or upload a file for me to analyze and help you make sense it. Let's get started! 😀`;
+  addMessage(introMessage, 'bot');
+});
+
 // Xử lý gửi tin nhắn bằng nút Gửi
 sendButton.addEventListener('click', async () => {
   const text = messageInput.value.trim();
