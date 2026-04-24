@@ -16,6 +16,7 @@ class VectorStoreService:
             model=settings.embeddings_model,
            
         )
+        
         self._get_vector_store()
         
         
@@ -45,5 +46,9 @@ class VectorStoreService:
         documents=''.join(
             doc.page_content for doc in results
         )
-        logger_service.info(f"Search similarity documents:🎯 {documents}")
+        logger_service.info(f"Search similarity documents:🎯 {results}")
         return documents
+    # def add_vector_store_response(self,response:list[Document]):
+    #     self.vector_store.add_documents(documents=response,metada={'source':'agent'})
+    #     logger_service.info(f'Add reponse {response} success! 🎯')
+

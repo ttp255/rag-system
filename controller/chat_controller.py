@@ -8,5 +8,5 @@ class ChatController:
         # TODO: Thêm logic xử lý tin nhắn ở đây
         # Ví dụ: message là {"text": "Nội dung tin nhắn"}
         
-        respone=self.chat_service.ask_agent(message['text'])
+        respone=self.chat_service.ask_agent(message['text'])[-1].content
         return JSONResponse(content={'response':respone})

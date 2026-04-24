@@ -13,7 +13,7 @@ class UploadService:
         self.file_name=file_name
         self.folder_upload=settings.file_upload
         self.document_service=DocumentService()
-          
+        
         
 
 

@@ -26,7 +26,7 @@ class ChatService:
                 temperature=0
             ),
             prompt=self.prompt,
-            tools=[tools_agent.query_context]
+            tools=[tools_agent.query_context,tools_agent.save_vector_store]
         )
     
     def ask_agent(self,query:str):
@@ -36,7 +36,7 @@ class ChatService:
        
         return self.agent.invoke({
             'messages':[('user',query)]
-        })['messages'][-1].content
+        })['messages']
 
 
         
