@@ -17,6 +17,8 @@ requirements.txt
 # test function
 test.ipynb
 
+#ignore quizz file
+quiz.js
 
 # html for scalablity afterward
 chat.html
